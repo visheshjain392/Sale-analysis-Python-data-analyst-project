@@ -1,219 +1,31 @@
-# Sale-analysis-Python-data-analyst-project
-This project performs end-to-end sales data analysis using Python. It includes data cleaning, preprocessing, exploratory data analysis (EDA), and visualization with NumPy, Pandas, Matplotlib, and Seaborn to identify trends, customer behavior, top products, and actionable business insights.
+# Diwali Sales Analysis with Python
 
-# 🛒 Sales Data Analysis using Python
+An exploratory sales-analysis portfolio exercise using pandas, NumPy, Matplotlib and Seaborn. The notebook illustrates data cleaning and comparisons of recorded amounts and order totals across customer groups, states and product categories.
 
-## 📌 Project Overview
+## Repository contents
+- [Diwali_Sales_Analysis.ipynb](Diwali_Sales_Analysis.ipynb): analysis and saved notebook outputs.
+- `Diwali Sales Data.csv`: input file referenced by the notebook. Dataset source, licensing and provenance have not been independently verified.
 
-This project demonstrates how Python can be used to clean, process, analyze, and visualize sales data. The goal is to identify business trends, discover insights, and make data-driven decisions using Exploratory Data Analysis (EDA).
-
-This project is designed for beginners who want to practice real-world Data Analytics skills using Python.
-
----
-
-
-# 🎯 Objectives
-
-- Import and explore sales data
-- Clean missing and duplicate values
-- Process and transform the dataset
-- Perform Exploratory Data Analysis (EDA)
-- Visualize business trends
-- Generate actionable insights
-
-# 📚 Most Used Data Analytics Libraries
-
-## NumPy
-
-Used for numerical computations and mathematical operations.
-
-Features
-
-- Arrays
-- Mathematical functions
-- Statistical calculations
-- Linear algebra
-
----
-
-## Pandas
-
-Used for data cleaning, manipulation, and analysis.
-
-Features
-
-- Read CSV files
-- Handle missing values
-- Remove duplicates
-- Merge datasets
-- Group data
-- Aggregate statistics
-
----
-
-## Matplotlib
-
-Used for creating visualizations.
-
-Examples
-
-- Line Chart
-- Bar Chart
-- Histogram
-- Pie Chart
-- Scatter Plot
-
----
-
-## Seaborn
-
-Built on Matplotlib and provides beautiful statistical visualizations.
-
-Examples
-
-- Heatmap
-- Boxplot
-- Pairplot
-- Countplot
-- Distribution Plot
-
----
-
-# 🧹 Data Cleaning & Processing Using Python
-
-The following preprocessing steps were performed.
-
-### Handling Missing Values
-
-- Identified null values
-- Removed or filled missing records
-
-### Removing Duplicate Records
-
-- Checked duplicate rows
-- Removed duplicate entries
-
-
-
-# 🔍 Exploratory Data Analysis (EDA)
-
-Exploratory Data Analysis helps understand patterns hidden inside the dataset.
-
-The following analyses were performed.
-
-## Customer Analysis
-
-Analyzed
-
-- Purchase frequency
-- Average order value
-
----
-
-## Regional Sales Analysis
-
-Compared sales across different regions.
-
----
-
-## Correlation Analysis
-
-Generated a heatmap to identify relationships between variables.
-
-
-
-# 📊 Skills Demonstrated
-
-- Python Programming
-- NumPy
-- Pandas
-- Data Cleaning
-- Data Processing
-- Exploratory Data Analysis
-- Data Visualization
-- Business Insight Generation
-- Statistical Analysis
-
----
-
-# 💡 Key Insights
-
-Some important business insights discovered during the analysis include
-
-- Monthly sales show seasonal trends.
-- A small number of products contribute to a large percentage of total revenue.
-- Some categories consistently outperform others.
-- Certain regions generate significantly higher sales.
-- Duplicate and missing records can affect business decisions if not handled properly.
-- Data visualization makes hidden patterns easier to identify.
-- Correlation analysis helps understand relationships between variables.
-- Customer purchasing behavior varies across different product categories.
-
----
-
-# 📖 Learning Outcomes
-
-After completing this project, I learned how to
-
-- Import datasets using Pandas
-- Clean messy real-world datasets
-- Handle missing and duplicate values
-- Perform data preprocessing
-- Explore data using EDA techniques
-- Create professional visualizations
-- Generate business insights from raw data
-- Use NumPy, Pandas, Matplotlib, and Seaborn effectively
-- Present analytical findings in a structured manner
-
----
-
-# ▶️ How to Run the Project
-
-Clone the repository
+## Local setup
 
 ```bash
-git clone https://github.com/visheshjain392/Sales-Data-Analysis.git
+git clone https://github.com/visheshjain392/Sale-analysis-Python-data-analyst-project.git
+cd Sale-analysis-Python-data-analyst-project
+python -m pip install numpy pandas matplotlib seaborn notebook
+jupyter notebook Diwali_Sales_Analysis.ipynb
 ```
 
-```bash
-cd Sales-Data-Analysis
-```
+Run cells in order with Python 3. The CSV is read from the repository root. Dependency versions are not pinned; a fresh execution has not been verified.
 
-Install dependencies
+## Analysis in the notebook
 
-```bash
-pip install -r requirements.txt
-```
+- Inspect shape, schema and missing values; remove two unused columns and rows with missing values; convert `Amount` to integer.
+- Plot record counts by gender, age group, marital status, occupation and product category.
+- Aggregate recorded amounts by gender, age group, state, marital status and gender, occupation and product category.
+- Rank the top 10 states and products by recorded order totals, and top states/categories by recorded amounts.
 
-Launch Jupyter Notebook
+## Interpretation and limitations
 
-```bash
-jupyter notebook
-```
+Record counts are not necessarily unique customers. Converting `Amount` to an integer can discard fractional amounts. This exploratory notebook does not implement duplicate removal, monthly trend analysis, a correlation heatmap or a validated profitability model. Saved outputs are historical; they are not a fresh rerun, client results or causal evidence. Verify input provenance and permission before reusing the dataset or outputs.
 
-Open
-
-```
-Sales_Analysis.ipynb
-```
-
-Run all cells.
-
----
-
-# 📌 Technologies Used
-
-- Python
-- Jupyter Notebook
-- NumPy
-- Pandas
-- Matplotlib
-- Seaborn
-
----
-
-# 👨‍💻 Author
-
-**Vishesh Jain**
-
-Data Analyst | Python | SQL | Power BI | Excel | Data Visualization | Exploratory Data Analysis
+**Vishesh Jain** · Python / SQL / Power BI / Excel
